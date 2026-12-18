@@ -40,8 +40,8 @@
 
 | 分類 | 採用技術 |
 |------|----------|
-| Framework | Next.js 15.5.28 (App Router) |
-| Language | TypeScript 5.5 |
+| Framework | Next.js 15.5.29 (App Router) |
+| Language | TypeScript 5.9 |
 | Styling | Tailwind CSS 3.4 |
 | Form | React Hook Form + Zod（`@hookform/resolvers`） |
 | Image | `next/image`（`next.config.js` で `images.unoptimized: true`。GCS 上の外部画像対応のため最適化は無効） |

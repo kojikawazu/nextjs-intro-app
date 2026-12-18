@@ -76,26 +76,26 @@
 
 | 技術 | バージョン | ドキュメント |
 |------|-----------|-------------|
-| Next.js | 15.5.28 | <https://nextjs.org/docs> |
+| Next.js | 15.5.29 | <https://nextjs.org/docs> |
 | React | 19.3.1 | <https://react.dev> |
-| TypeScript | 5.5.2 | <https://www.typescriptlang.org/docs/> |
-| Tailwind CSS | 3.4.4 | <https://tailwindcss.com/docs> |
-| React Hook Form | ^7.90.0 | <https://react-hook-form.com> |
+| TypeScript | 5.9.3 | <https://www.typescriptlang.org/docs/> |
+| Tailwind CSS | 3.4.19 | <https://tailwindcss.com/docs> |
+| React Hook Form | ^7.92.0 | <https://react-hook-form.com> |
 | Zod | ^4.6.7 | <https://zod.dev> |
-| Resend | ^6.34.1 | <https://resend.com/docs> |
+| Resend | ^6.39.0 | <https://resend.com/docs> |
 | @google-cloud/storage | ^8.4.0 | <https://cloud.google.com/storage/docs/reference/libraries> |
 | clsx | ^2.1.1 | <https://github.com/lukeed/clsx> |
-| tailwind-merge | ^3.7.0 | <https://github.com/dcastil/tailwind-merge> |
+| tailwind-merge | ^3.7.1 | <https://github.com/dcastil/tailwind-merge> |
 
 ### 2.2 開発ツール
 
 | ツール | バージョン | ドキュメント |
 |--------|-----------|-------------|
 | ESLint | 9.39.5 | <https://eslint.org/docs/latest/> |
-| Prettier | ^3.3.2 | <https://prettier.io/docs/en/> |
-| @typescript-eslint | ^7.18.0 | <https://typescript-eslint.io/> |
-| PostCSS | 8.4.38 | <https://postcss.org/> |
-| Autoprefixer | 10.4.19 | <https://github.com/postcss/autoprefixer> |
+| Prettier | ^3.10.1 | <https://prettier.io/docs/en/> |
+| @typescript-eslint | ^8.74.0 | <https://typescript-eslint.io/> |
+| PostCSS | 8.5.33 | <https://postcss.org/> |
+| Autoprefixer | 10.7.0 | <https://github.com/postcss/autoprefixer> |
 
 ### 2.3 インフラ・サービス
 
