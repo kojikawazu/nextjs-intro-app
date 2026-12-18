@@ -125,43 +125,43 @@
 
 | パッケージ | バージョン | 用途 |
 |-----------|-----------|------|
-| next | 15.5.28 | React フレームワーク (App Router) |
+| next | 15.5.29 | React フレームワーク (App Router) |
 | react | 19.3.1 | UI ライブラリ |
 | react-dom | 19.3.1 | React DOM レンダラー |
 | @google-cloud/storage | ^8.4.0 | Google Cloud Storage クライアント |
-| resend | ^6.34.1 | メール送信サービスクライアント |
-| react-hook-form | ^7.90.0 | フォーム状態管理 |
-| @hookform/resolvers | ^5.9.1 | React Hook Form 用バリデーションリゾルバー |
+| resend | ^6.39.0 | メール送信サービスクライアント |
+| react-hook-form | ^7.92.0 | フォーム状態管理 |
+| @hookform/resolvers | ^5.9.2 | React Hook Form 用バリデーションリゾルバー |
 | zod | ^4.6.7 | スキーマバリデーション |
 | clsx | ^2.1.1 | 条件付きクラス名結合 |
-| tailwind-merge | ^3.7.0 | Tailwind CSS クラスの競合解決 |
+| tailwind-merge | ^3.7.1 | Tailwind CSS クラスの競合解決 |
 
 ### 2.2 開発依存パッケージ
 
 | パッケージ | バージョン | 用途 |
 |-----------|-----------|------|
-| typescript | 5.5.2 | 型安全な JavaScript |
-| @types/node | 24.19.2 | Node.js 型定義（実行環境の Node メジャーに揃える） |
-| @types/react | 19.3.0 | React 型定義 |
+| typescript | 5.9.3 | 型安全な JavaScript |
+| @types/node | 24.19.4 | Node.js 型定義（実行環境の Node メジャーに揃える） |
+| @types/react | 19.3.2 | React 型定義 |
 | @types/react-dom | 19.3.0 | React DOM 型定義 |
-| tailwindcss | 3.4.4 | ユーティリティファースト CSS フレームワーク |
-| postcss | 8.5.31 | CSS 変換ツール |
-| autoprefixer | 10.6.1 | ベンダープレフィックス自動付与 |
+| tailwindcss | 3.4.19 | ユーティリティファースト CSS フレームワーク |
+| postcss | 8.5.33 | CSS 変換ツール |
+| autoprefixer | 10.7.0 | ベンダープレフィックス自動付与 |
 | eslint | 9.39.5 | JavaScript/TypeScript リンター（flat config） |
-| eslint-config-next | 16.4.2 | Next.js 用 ESLint 設定。**アプリの Next.js は 15 系のまま**で、本パッケージは `next` への peer 依存を持たない（issue #133） |
-| typescript-eslint | ^8.72.0 | TypeScript 用パーサ / プラグインの統合パッケージ（旧 `@typescript-eslint/*` v7 を置換） |
-| eslint-plugin-jsdoc | ^65.4.0 | JSDoc（TSDoc）コメントの静的検査（`src/**` の TS/TSX 対象） |
-| prettier | ^3.9.10 | コードフォーマッター |
+| eslint-config-next | 16.4.6 | Next.js 用 ESLint 設定。**アプリの Next.js は 15 系のまま**で、本パッケージは `next` への peer 依存を持たない（issue #133） |
+| typescript-eslint | ^8.74.0 | TypeScript 用パーサ / プラグインの統合パッケージ（旧 `@typescript-eslint/*` v7 を置換） |
+| eslint-plugin-jsdoc | ^65.5.5 | JSDoc（TSDoc）コメントの静的検査（`src/**` の TS/TSX 対象） |
+| prettier | ^3.10.1 | コードフォーマッター |
 | vitest | ^4.1.12 | テストランナー（ユニットテスト） |
 | @vitest/coverage-v8 | ^4.1.12 | カバレッジ計測（v8 プロバイダ） |
 | @testing-library/react | ^16.3.3 | React コンポーネントの描画・操作テスト（コンポーネントテスト導入時に使用） |
 | @testing-library/jest-dom | ^7.0.1 | DOM アサーションマッチャー拡張 |
-| @testing-library/user-event | ^14.6.8 | ユーザー操作のシミュレーション |
+| @testing-library/user-event | ^14.6.13 | ユーザー操作のシミュレーション |
 | jsdom | ^30.1.3 | テスト実行時のブラウザ環境エミュレーション |
-| testcontainers | ^12.2.1 | 統合 / E2E テストで fake-gcs-server コンテナを起動（要 Docker） |
+| testcontainers | ^12.2.3 | 統合 / E2E テストで fake-gcs-server コンテナを起動（要 Docker） |
 | msw | ^2.15.0 | 統合テストで Resend の HTTP をモック |
-| @playwright/test | ^1.64.1 | E2E（実ブラウザ）テスト |
-| markdownlint-cli2 | ^0.24.0 | Markdown（docs/ 等）の静的検査 |
+| @playwright/test | ^1.65.1 | E2E（実ブラウザ）テスト |
+| markdownlint-cli2 | ^0.24.2 | Markdown（docs/ 等）の静的検査 |
 
 ### 2.3 動作環境要件
 
@@ -178,7 +178,7 @@
 
 | 対象 | 上書き後 | 理由 | 外す条件 |
 |---|---|---|---|
-| `next>postcss` | ^8.5.29 | next 15 系が `postcss@8.4.31` を固定しており（15.5.28 でも同じ）、high 2 件を含む 4 件の脆弱性が残る。next 16 自身が 8.5 系（8.5.23）を使うため、8.5 系への引き上げは Next の想定内と判断 | next 16 への移行（issue #88）で next 自身が 8.5.23 以上を要求するようになったとき |
+| `next>postcss` | ^8.5.29 | next 15 系が `postcss@8.4.31` を固定しており（15.5.29 でも同じ）、high 2 件を含む 4 件の脆弱性が残る。next 16 自身が 8.5 系（8.5.23）を使うため、8.5 系への引き上げは Next の想定内と判断 | next 16 への移行（issue #88）で next 自身が 8.5.23 以上を要求するようになったとき |
 
 **外す条件を満たしたため外したもの**（issue #193）:
 
@@ -195,6 +195,8 @@
 | `postcss-selector-parser` | ^7.1.6 | tailwindcss 3（`^6.1.2`）経由。7.0.0 の破壊的変更は「走査中の挿入を安全にした」1 点のみだが、tailwind 3 は走査しながらセレクタを書き換えるため、**上書きの前後で生成 CSS を比較し、tailwind 単体の出力・Next のビルド成果物ともバイト単位で同一**であることを確認した | tailwindcss 4 へ移行したとき（tailwind 3 自体の依存ではなくなる） |
 
 > **CSS の同一性はこの時点の入力に対する確認である。** 新しいバリアント（`group-*` / `peer-*` / 任意セレクタ等）を使い始めた場合は、tailwind 3 が 7 系の parser で想定どおりのセレクタを生成するかを、E2E かビルド成果物で確かめること。
+>
+> tailwindcss 3.4.4 → 3.4.19 の更新時にも生成 CSS を比較した（issue #204）。差分は、既定変数ブロックの出力位置、`[hidden]` が `until-found` を除外するようになったこと、`mt-1.5` 等から誤って抽出されていた未使用クラス（`mt-1` / `gap-1` 等 7 個）が出なくなったことの 3 点で、使用中のクラスの欠落は無い。
 
 **修正版が存在しないため対応できないもの**: なし。
 
